@@ -23,7 +23,10 @@ body.look{background:var(--bg);padding-bottom:76px;min-height:100vh}
 .brand .ic{width:18px;height:18px;color:var(--accent);flex:none}
 .brand b{color:var(--brand-b)}
 .links{display:none}
-.lang{font-size:11px;letter-spacing:.06em;opacity:.8;white-space:nowrap}
+.lang{font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.lang a{display:inline-block;padding:8px 4px;margin:-8px 0;opacity:.75;text-decoration:underline;text-underline-offset:3px}
+.lang a:hover{opacity:1}
+.lang b{font-weight:800}
 .nav .nav-cta{display:none}
 .burger{flex:none;width:40px;height:40px;margin:-8px -10px -8px -4px;border:0;background:none;color:inherit;display:grid;place-items:center;cursor:pointer}
 .burger span{display:block;width:22px;height:14px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;position:relative}
@@ -122,6 +125,8 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
 
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 .gallery .ph{aspect-ratio:1;border-radius:calc(var(--radius) * .6)}
+.ph.has-img{background:#222}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 
 .party{display:grid;gap:14px}
 .party-photo{height:160px}
@@ -161,7 +166,7 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
   .songs-band h2{font-size:28px}
   .songs-intro,.songs-pop{grid-column:1}
   .songs-tools{grid-column:2;grid-row:1 / span 2}
-  .venues{grid-template-columns:repeat(3,1fr);gap:16px}
+  .venues{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
   .gallery{grid-template-columns:repeat(6,1fr);gap:10px}
   .party{grid-template-columns:1fr 1fr;align-items:center;gap:40px}
   .party-photo{height:280px}
@@ -277,6 +282,20 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
 .demobar button[aria-pressed="true"]{background:#fff3a8;color:#2a2200}
 .demobar .db-sep{width:1px;height:20px;background:rgba(255,255,255,.25);margin:0 3px}
 @media (max-width:360px){.demobar{gap:1px;font-size:12px}.demobar a,.demobar button{min-width:30px;padding:0 7px}.demobar .db-sep{display:none}}
+/* embedded in the phone view: no demo bar inside the phone */
+.embed .demobar{display:none}
+.embed body.look{padding-bottom:0}
+.demobar [data-phone]{display:none}
+@media (min-width:760px){.demobar [data-phone]{display:grid}}
+.sk-toast-act{margin-left:10px;padding:4px 10px;border-radius:999px;border:0;background:#fff3a8;color:#2a2200;font:700 13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+
+/* phone view: the same page at phone size, for computers */
+.pv-open,.pv-open body{overflow:hidden}
+.pv{position:fixed;inset:0;z-index:45;display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 16px 76px;background:rgba(14,12,22,.84);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);overflow:auto}
+.pv-device{flex:none;width:414px;height:min(868px,calc(100vh - 150px));min-height:480px;border:12px solid #0d0c14;border-radius:46px;background:#0d0c14;box-shadow:0 24px 60px rgba(0,0,0,.5),inset 0 0 0 1px #2a2838;overflow:hidden}
+.pv-device iframe{display:block;width:100%;height:100%;border:0;border-radius:34px;background:#fff}
+.pv-close{position:fixed;top:14px;right:16px;z-index:46;padding:8px 14px;border-radius:999px;border:0;background:#fff;color:#14121c;font:700 13px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.pv-cap{color:#d9d6e6;font:600 12px/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.04em}
 .sk-toast{position:fixed;left:50%;bottom:calc(64px + env(safe-area-inset-bottom));transform:translate(-50%,12px);z-index:60;width:max-content;max-width:min(92vw,440px);padding:12px 16px;border-radius:12px;background:#14121c;color:#fff;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
 .sk-toast.show{opacity:1;transform:translate(-50%,0)}
 .sk-toast b{color:#fff3a8;margin-right:6px}

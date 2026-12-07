@@ -16,6 +16,8 @@
   .top .wrap{display:flex;align-items:center;gap:10px;padding-top:16px;padding-bottom:16px;font-weight:800;letter-spacing:.04em;font-size:15px}
   .top svg{width:20px;height:20px;color:#52e2ff}
   .top b{color:#ff4f9a}
+  .top-lang{font-size:13px;letter-spacing:.04em}
+  .top-lang a{color:#f6f3ff}
   .top .tag-demo{margin-left:auto;background:#fff3a8;color:#2a2200;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
   .intro{padding:40px 0 8px}
   h1{font-size:clamp(30px,5vw,44px);line-height:1.1;letter-spacing:-.02em}
@@ -61,12 +63,12 @@
   <symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
 </svg>
 
-<header class="top"><div class="wrap"><svg aria-hidden="true"><use href="#mic"/></svg><span>SIHL <b>KARAOKE</b></span><span class="tag-demo">Design demo</span></div></header>
+<header class="top"><div class="wrap"><svg aria-hidden="true"><use href="#mic"/></svg><span>SIHL <b>KARAOKE</b></span><span class="tag-demo">Design demo</span><span class="lang top-lang"><a href="de/" hreflang="de" lang="de" title="Deutsch">DE</a><span aria-hidden="true"> · </span><b aria-current="true">EN</b></span></div></header>
 
 <main class="wrap">
   <section class="intro">
     <h1>One website, four looks</h1>
-    <p class="lede">The same small site for karaoke nights in partner bars, dressed four ways. Each one is a working page, so open it on your phone as well as a computer. The bar at the bottom of every page switches between the looks.</p>
+    <p class="lede">The same small site for karaoke nights in partner bars, dressed four ways. Each one is a working page, so open it on your phone as well as a computer. The bar at the bottom of every page switches between the looks, and on a computer its Phone button shows the page at phone size.</p>
   </section>
 
   <section class="cards" aria-label="The four looks">
@@ -91,8 +93,8 @@
   <h2 class="sub">Also in the demo</h2>
   <div class="more-links">
     <a href="neon/?night=1"><b>On the night</b><span>The page while a night is on: the queue button and how the evening works, at the top.</span></a>
+    <a href="admin/"><b>The owners' editor</b><span>Add a night, some photos or a new place, then see it on the demo site. Try it on a phone.</span></a>
     <a href="compare/"><b>All four side by side</b><span>Each look in a computer window and a phone window, best on a big screen.</span></a>
-    <a href="owner/"><b>The owner's side</b><span>How events, photos and places get added from a phone.</span></a>
   </div>
 
   <h2 class="sub">What works in this demo</h2>
@@ -101,6 +103,9 @@
     <li><b>Event night.</b> The queue button appears only while a night is on. Press <b>Event night</b> in the bar at the bottom to see it any time.</li>
     <li><b>Song search and My songs.</b> Search opens KaraFun's full catalogue. Save keeps a list on your phone, with no account.</li>
     <li><b>Add to calendar.</b> Each date downloads a calendar entry, marked as a demo sample.</li>
+    <li><b>The editor.</b> Nights, photos and places added in the editor show on the demo site straight away. They stay in your browser; nothing is uploaded.</li>
+    <li><b>Phone view.</b> On a computer, <b>Phone</b> in the bottom bar shows the page as a phone would.</li>
+    <li><b>German and English.</b> The DE · EN switch at the top of every page swaps language and keeps your place.</li>
     <li><b>Everything else</b> (Instagram, maps, enquiries) shows a short note saying what it does on the real site.</li>
   </ul>
 </main>

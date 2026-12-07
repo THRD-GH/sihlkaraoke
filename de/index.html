@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14121c">
+<title>Sihl Karaoke · Design-Demo der Website</title>
+<meta name="description" content="Design-Demo für eine Karaoke-Website: vier Stile, jeder eine funktionierende Seite. Beispielinhalte.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  body{font:16px/1.55 "Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f3f1f7;color:#1d1b26}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .top{background:#14121c;color:#f6f3ff}
+  .top .wrap{display:flex;align-items:center;gap:10px;padding-top:16px;padding-bottom:16px;font-weight:800;letter-spacing:.04em;font-size:15px}
+  .top svg{width:20px;height:20px;color:#52e2ff}
+  .top b{color:#ff4f9a}
+  .top-lang{font-size:13px;letter-spacing:.04em}
+  .top-lang a{color:#f6f3ff}
+  .top .tag-demo{margin-left:auto;background:#fff3a8;color:#2a2200;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
+  .intro{padding:40px 0 8px}
+  h1{font-size:clamp(30px,5vw,44px);line-height:1.1;letter-spacing:-.02em}
+  .lede{max-width:720px;color:#46425a;margin-top:10px;font-size:17px}
+  .cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));padding:28px 0 8px}
+  .card{display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;color:#1d1b26;box-shadow:0 1px 2px rgba(20,16,40,.08),0 8px 24px rgba(20,16,40,.08);transition:transform .15s,box-shadow .15s}
+  .card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 2px 4px rgba(20,16,40,.1),0 14px 32px rgba(20,16,40,.16)}
+  .mini{background:var(--bg);color:var(--ink);padding:0 0 16px;font-family:var(--font-body)}
+  .mini-nav{display:flex;align-items:center;gap:6px;padding:10px 14px;background:var(--nav-bg);color:var(--nav-ink);font:800 11px/1 var(--font-display);letter-spacing:.05em;border-bottom:1px solid var(--line)}
+  .mini-nav svg{width:13px;height:13px;color:var(--accent)}
+  .mini-nav b{color:var(--brand-b)}
+  .mini-photo{height:96px;margin:12px 14px 0;border-radius:var(--radius);background:var(--ph1)}
+  .mini-h{font:800 22px/1.05 var(--font-display);letter-spacing:var(--h-track);text-transform:var(--h-case);margin:12px 14px 10px}
+  .mini-h em{font-style:normal;color:var(--primary-ink)}
+  .mini-btn{display:inline-block;margin-left:14px;padding:6px 12px;border-radius:var(--btn-radius);background:var(--primary);color:var(--on-primary);font:800 12px/1.2 var(--font-body);border:var(--btn-border)}
+  .t-neon .mini-photo{background:radial-gradient(circle at 70% 30%,rgba(82,226,255,.45),transparent 40%),radial-gradient(circle at 25% 75%,rgba(255,79,154,.5),transparent 45%),var(--ph1)}
+  .t-marquee .mini-photo{border:5px dotted #f3c35b;box-shadow:0 0 0 3px #2a1410}
+  .t-pop .mini-nav{border-bottom:3px solid #111}
+  .t-pop .mini-photo,.t-pop .mini-btn{border:3px solid #111;box-shadow:4px 4px 0 #111}
+  .t-pop .mini-h{font-weight:900}
+  .t-pop .mini-h em{color:#ff3e8a}
+  .t-swiss .mini-nav{border-bottom:1px solid #111}
+  .t-swiss .mini-h{font-weight:700;font-size:26px}
+  .card-text{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1;font-family:"Geist",system-ui,sans-serif}
+  .card-text h2{font-size:20px;line-height:1.2;display:flex;align-items:center;gap:10px}
+  .ltr{flex:none;width:30px;height:30px;border-radius:50%;background:#1d1b26;color:#fff;font-size:14px;display:grid;place-items:center}
+  .card-text p{color:#4f4a63;font-size:15px}
+  .go{margin-top:auto;padding-top:6px;font-weight:800;color:#3b35c4;font-size:15px}
+  h2.sub{font-size:22px;margin:34px 0 12px}
+  .more-links{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .more-links a{display:block;background:#fff;border-radius:14px;padding:16px 18px;text-decoration:none;color:#1d1b26;box-shadow:0 1px 2px rgba(20,16,40,.08)}
+  .more-links a:hover{box-shadow:0 6px 18px rgba(20,16,40,.12)}
+  .more-links b{display:block;font-size:16px;margin-bottom:2px}
+  .more-links span{color:#4f4a63;font-size:15px}
+  .works{list-style:none;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .works li{background:#fff;border-radius:14px;padding:14px 16px;color:#46425a;font-size:15px}
+  .works b{color:#1d1b26}
+  .foot-page{padding:36px 0 48px;color:#5a5570;font-size:14px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap"><svg aria-hidden="true"><use href="#mic"/></svg><span>SIHL <b>KARAOKE</b></span><span class="tag-demo">Design-Demo</span><span class="lang top-lang"><b aria-current="true">DE</b><span aria-hidden="true"> · </span><a href="../" hreflang="en" lang="en" title="English">EN</a></span></div></header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>Eine Website, vier Stile</h1>
+    <p class="lede">Dieselbe kleine Website für Karaoke-Abende in Partnerbars, in vier Stilen gestaltet. Jeder ist eine funktionierende Seite und lässt sich auf dem Handy wie auf dem Computer ansehen. Die Leiste unten auf jeder Seite wechselt zwischen den Stilen, und auf dem Computer zeigt ihr Knopf «Handy» die Seite in Handygrösse.</p>
+  </section>
+
+  <section class="cards" aria-label="Die vier Stile">
+    <a class="card t-neon" href="neon/">
+      <div class="mini" aria-hidden="true"><div class="mini-nav"><svg><use href="#mic"/></svg><span>SIHL <b>KARAOKE</b></span></div><div class="mini-photo"></div><p class="mini-h">Schnapp dir das Mikro.<br><em>Den Rest machen wir.</em></p><span class="mini-btn">Zu den Daten</span></div>
+      <div class="card-text"><h2><span class="ltr">A</span>Neon-Nacht</h2><p>Dunkel und leuchtend, gemacht für späte Abende in Bars. Am nächsten am ersten Entwurf.</p><span class="go">Stil A öffnen →</span></div>
+    </a>
+    <a class="card t-marquee" href="marquee/">
+      <div class="mini" aria-hidden="true"><div class="mini-nav"><svg><use href="#mic"/></svg><span>SIHL <b>KARAOKE</b></span></div><div class="mini-photo"></div><p class="mini-h">Schnapp dir das Mikro.<br><em>Den Rest machen wir.</em></p><span class="mini-btn">Zu den Daten</span></div>
+      <div class="card-text"><h2><span class="ltr">B</span>Varieté</h2><p>Creme, Dunkelrot und Bühnenlichter, die Daten wie Eintrittskarten. Passt zu Themenabenden.</p><span class="go">Stil B öffnen →</span></div>
+    </a>
+    <a class="card t-pop" href="pop/">
+      <div class="mini" aria-hidden="true"><div class="mini-nav"><svg><use href="#mic"/></svg><span>SIHL <b>KARAOKE</b></span></div><div class="mini-photo"></div><p class="mini-h">Schnapp dir das Mikro.<br><em>Den Rest machen wir.</em></p><span class="mini-btn">Zu den Daten</span></div>
+      <div class="card-text"><h2><span class="ltr">C</span>Pop</h2><p>Hell, mit dicken Umrissen und harten Schatten. Wirkt auch bei Tag lustig und verkauft so auch private Anlässe.</p><span class="go">Stil C öffnen →</span></div>
+    </a>
+    <a class="card t-swiss" href="swiss/">
+      <div class="mini" aria-hidden="true"><div class="mini-nav"><svg><use href="#mic"/></svg><span>SIHL <b>KARAOKE</b></span></div><div class="mini-photo"></div><p class="mini-h">Schnapp dir das Mikro.<br><em>Den Rest machen wir.</em></p><span class="mini-btn">Zu den Daten</span></div>
+      <div class="card-text"><h2><span class="ltr">D</span>Schweizer Stil</h2><p>Weiss, Schwarz und ein Rot, die Daten als schlichte Liste. Am besten für Firmenanlässe.</p><span class="go">Stil D öffnen →</span></div>
+    </a>
+  </section>
+
+  <h2 class="sub">Ausserdem in der Demo</h2>
+  <div class="more-links">
+    <a href="neon/?night=1"><b>Am Abend selbst</b><span>Die Seite, solange ein Abend läuft: zuoberst der Anmelde-Knopf und wie der Abend funktioniert.</span></a>
+    <a href="admin/"><b>Der Editor für die Inhaber</b><span>Einen Abend, Fotos oder einen neuen Ort eintragen und gleich auf der Demo-Website sehen. Am besten auf dem Handy ausprobieren.</span></a>
+    <a href="compare/"><b>Alle vier nebeneinander</b><span>Jeder Stil in einem Computer- und einem Handyfenster, am besten auf einem grossen Bildschirm.</span></a>
+  </div>
+
+  <h2 class="sub">Was in dieser Demo funktioniert</h2>
+  <ul class="works">
+    <li><b>Daten, die sich selbst pflegen.</b> Die Beispieldaten rücken mit dem Kalender nach, und vergangene Abende verschwinden, ohne dass jemand die Website anfasst.</li>
+    <li><b>Live-Abend.</b> Der Anmelde-Knopf erscheint nur, solange ein Abend läuft. Mit <b>Live-Abend</b> in der Leiste unten lässt er sich jederzeit zeigen.</li>
+    <li><b>Songsuche und Meine Songs.</b> Die Suche öffnet den ganzen KaraFun-Katalog. «Merken» speichert eine Liste auf dem Handy, ohne Konto.</li>
+    <li><b>In den Kalender.</b> Jedes Datum lädt einen Kalendereintrag herunter, als Demo-Beispiel markiert.</li>
+    <li><b>Der Editor.</b> Abende, Fotos und Orte aus dem Editor erscheinen sofort auf der Demo-Website. Sie bleiben im Browser, es wird nichts hochgeladen.</li>
+    <li><b>Handyansicht.</b> Auf dem Computer zeigt <b>Handy</b> in der Leiste unten die Seite so, wie ein Handy sie zeigt.</li>
+    <li><b>Deutsch und Englisch.</b> Der Schalter DE · EN oben auf jeder Seite wechselt die Sprache und bleibt an derselben Stelle.</li>
+    <li><b>Alles andere</b> (Instagram, Karten, Anfragen) zeigt einen kurzen Hinweis, was es auf der echten Website tut.</li>
+  </ul>
+</main>
+
+<footer class="wrap foot-page">Eine Design-Demo mit Beispielnamen, -daten, -orten und -fotos. Keine echte Firmenwebsite.</footer>
+</body>
+</html>
