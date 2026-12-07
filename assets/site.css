@@ -131,6 +131,21 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
 .party{display:grid;gap:14px}
 .party-photo{height:160px}
 .party-text p{color:var(--muted)}
+.price{margin-top:14px;padding:12px 14px;border:1.5px dashed var(--line-strong);border-radius:var(--radius)}
+.party-text .price-line{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;color:var(--ink)}
+.price-from{font:800 22px/1.15 var(--font-display);letter-spacing:var(--h-track)}
+.party-text .price-what{font-size:14px;margin-top:4px}
+
+/* Questions: plain <details>, so they open without JavaScript */
+.faq-list{display:grid;gap:8px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;font-weight:700;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font:400 22px/1 var(--font-body);color:var(--primary-ink);transition:transform .15s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 14px 14px;color:var(--muted);font-size:14.5px}
+.faq details b{color:var(--ink)}
+.faq details a{color:var(--primary-ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
 .foot{margin-top:30px;padding:18px 16px 24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 16px;color:var(--muted);font-size:13px}
 .foot a:hover{text-decoration:underline}
@@ -170,6 +185,7 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
   .gallery{grid-template-columns:repeat(6,1fr);gap:10px}
   .party{grid-template-columns:1fr 1fr;align-items:center;gap:40px}
   .party-photo{height:280px}
+  .faq-list{grid-template-columns:1fr 1fr;align-items:start;gap:12px 16px}
   .foot{padding:24px 40px 32px;margin-top:48px}
   .foot-note{flex-basis:auto;margin-left:auto}
 }
@@ -210,7 +226,7 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
 .t-marquee .date{border-radius:0;width:64px;align-self:stretch;border-right:2px dashed #fff7e6;padding:10px 0}
 .t-marquee .ev-body{padding:12px 12px 12px 0}
 .t-marquee .tag{border-radius:3px;letter-spacing:.04em;text-transform:uppercase;font-size:10px}
-.t-marquee .venue{border-left:5px solid var(--primary)}
+.t-marquee .venue,.t-marquee .faq details{border-left:5px solid var(--primary)}
 .t-marquee .songs-band{box-shadow:inset 0 0 0 4px #2a1410,inset 0 0 0 8px #f3c35b}
 .t-marquee .gallery .ph{border:3px solid #fffaf1;box-shadow:0 0 0 1px #e3d2b8}
 .t-marquee .tonight{border:6px dotted #f3c35b;box-shadow:0 0 0 3px #2a1410}
@@ -237,6 +253,9 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
 .t-pop .hero h1 em{color:#ff3e8a}
 .t-pop .sticker{display:grid;place-items:center;position:absolute;top:2px;right:14px;width:88px;height:88px;border-radius:50%;background:#ff3e8a;color:#111;font:900 12px/1.1 "Arial Black","Geist",Arial,sans-serif;text-align:center;transform:rotate(12deg);border:3px solid #111;z-index:2;padding:8px}
 .t-pop .foot{border-top:3px solid #111}
+.t-pop .faq details{border:3px solid #111;box-shadow:4px 4px 0 #111}
+.t-pop .price{border:3px dashed #111}
+.t-pop .price-from{font-weight:900}
 .t-pop .menu-open .links{border-bottom:3px solid #111}
 @container (min-width:720px){
   .t-pop .sticker{top:26px;right:24px;width:110px;height:110px;font-size:14px}
@@ -262,6 +281,11 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
 .t-swiss .venue{border:0;border-top:2px solid #111;padding:12px 0;background:none}
 .t-swiss .eyebrow{letter-spacing:.06em}
 .t-swiss .tonight{border:0;border-top:4px solid #e30613;background:#f6f6f6}
+.t-swiss .price{border:0;border-left:4px solid #e30613;border-radius:0;padding:2px 0 2px 14px}
+.t-swiss .faq-list{row-gap:0;column-gap:32px;border-top:2px solid #111}
+.t-swiss .faq details{border:0;border-bottom:1px solid var(--line);background:none}
+.t-swiss .faq summary{padding:14px 0}
+.t-swiss .faq details p{padding:0 0 14px}
 @container (min-width:720px){
   .t-swiss .hero{grid-template-columns:1fr;gap:28px}
   .t-swiss .hero h1{font-size:76px;line-height:.98}
