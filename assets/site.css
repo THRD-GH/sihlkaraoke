@@ -125,8 +125,8 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
 
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 .gallery .ph{aspect-ratio:1;border-radius:calc(var(--radius) * .6)}
-.ph.has-img{background:#222}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ph.has-img span{background:rgba(0,0,0,.6);color:#fff;padding:3px 7px;border-radius:4px}
 
 .party{display:grid;gap:14px}
 .party-photo{height:160px}
@@ -273,6 +273,7 @@ button.more{background:none;border:0;font-family:var(--font-body);cursor:pointer
   --h-track:-.03em;--h-case:none;--radius:0px;--btn-radius:0px}
 .t-swiss .nav{border-bottom:1px solid #111}
 .t-swiss .hero h1{font-weight:700}
+.t-swiss .ph img{filter:grayscale(1)}
 .t-swiss .events{gap:0;border-top:2px solid #111}
 .t-swiss .ev{border:0;border-bottom:1px solid var(--line);padding:14px 0;background:none}
 .t-swiss .date{width:auto;min-width:56px;align-items:flex-start;padding:0}

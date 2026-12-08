@@ -15,6 +15,8 @@
   const params = new URLSearchParams(location.search);
   const EMBED = params.get('embed') === '1' && window.top !== window;
   if (EMBED) document.documentElement.classList.add('embed');
+  // assets/photos/, whichever folder the page is in (pages sit one or two levels down)
+  const PHOTOS = document.currentScript ? new URL('photos/', document.currentScript.src).href : '/assets/photos/';
 
   const TEXT = {
     en: {
@@ -46,7 +48,10 @@
       nightOn: 'Event night preview: the page as it looks while a night is on, with the queue button at the top.',
       nightOff: 'Back to a normal day: the queue button is gone until the next night starts.',
       pvClose: 'Close phone view', pvCap: 'Phone view · 390 × 844',
-      demo: 'Demo', photoAlt: 'Photo from a karaoke night'
+      demo: 'Demo', photoAlt: 'Photo from a karaoke night',
+      samples: ['Two women laughing as they sing together', 'Two friends singing a duet',
+        'A microphone on a stand, with party lights behind', 'A man singing in a packed bar, in black and white',
+        'A woman singing under pink stage lights', 'A woman in a denim jacket singing on stage']
     },
     de: {
       days: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'],
@@ -77,7 +82,10 @@
       nightOn: 'Vorschau Live-Abend: So sieht die Seite aus, solange ein Abend läuft, mit dem Anmelde-Knopf zuoberst.',
       nightOff: 'Wieder ein normaler Tag: Der Anmelde-Knopf ist weg, bis der nächste Abend beginnt.',
       pvClose: 'Handyansicht schliessen', pvCap: 'Handyansicht · 390 × 844',
-      demo: 'Demo', photoAlt: 'Foto von einem Karaoke-Abend'
+      demo: 'Demo', photoAlt: 'Foto von einem Karaoke-Abend',
+      samples: ['Zwei Frauen singen zusammen und lachen', 'Zwei Freundinnen singen ein Duett',
+        'Ein Mikrofon auf dem Ständer, dahinter Partylichter', 'Ein Mann singt in einer vollen Bar, schwarz-weiss',
+        'Eine Frau singt im pinken Bühnenlicht', 'Eine Frau in Jeansjacke singt auf der Bühne']
     }
   };
   const T = TEXT[LANG];
@@ -258,15 +266,15 @@
       const photos = list(KEY.photos).filter(p => p && typeof p.src === 'string' && p.src.startsWith('data:image/'));
       const shades = ['', 'p2', 'p3', 'p2', 'p3', ''];
       gallery.replaceChildren(...shades.map((shade, i) => {
-        const tile = el('div', 'ph' + (shade ? ' ' + shade : ''));
-        if (photos[i]) {
-          tile.classList.add('has-img');
-          const img = el('img');
-          img.src = photos[i].src;
-          img.alt = T.photoAlt;
-          img.loading = 'lazy';
-          tile.append(img);
-        }
+        const tile = el('div', 'ph has-img' + (shade ? ' ' + shade : ''));
+        // The owners' photos come first; sample pictures fill the rest of the six tiles.
+        const own = photos[i], n = i - photos.length;
+        const img = el('img');
+        img.src = own ? own.src : PHOTOS + 'gallery-' + (n + 1) + '.jpg';
+        img.alt = own ? T.photoAlt : T.samples[n];
+        img.loading = 'lazy';
+        if (!own) img.width = img.height = 480;
+        tile.append(img);
         return tile;
       }));
     }

@@ -112,7 +112,7 @@ function lookPage(L, site, look) {
 ${generated}
 ${SPRITE}
 <div class="cq">
-${site.replace(/\{\{ALT\}\}/g, L.alt(look.slug))}
+${site.replace(/\{\{ALT\}\}/g, L.alt(look.slug)).replace(/\{\{UP\}\}/g, L.up)}
 </div>
 <nav class="demobar" aria-label="${L.bar.label}">
   <a class="db-home" href="../" title="${L.bar.home}">Demo</a><span class="db-sep"></span>${bar}<span class="db-sep"></span><button type="button" data-night aria-pressed="false" title="${L.bar.nightTitle}">${L.bar.night}</button><button type="button" data-phone aria-pressed="false" title="${L.bar.phoneTitle}">${L.bar.phone}</button>
@@ -177,7 +177,7 @@ function comparePage(L, site) {
 ${generated}
 ${SPRITE}
 <template id="site">
-${site.replace(/\{\{ALT\}\}/g, L.alt('compare'))}
+${site.replace(/\{\{ALT\}\}/g, L.alt('compare')).replace(/\{\{UP\}\}/g, L.up)}
 </template>
 
 <header class="page-head">

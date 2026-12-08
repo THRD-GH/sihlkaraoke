@@ -20,6 +20,7 @@ are KaraFun's public song search.
 | `assets/site.css` | The page, phone first, with the wide layout on a container query; then the four looks; the demo bar and phone view |
 | `assets/site.js` | Rolling sample dates, past nights dropping off, the event-night panel, add to calendar, My songs, the phone view, and the `SK` object the editor uses |
 | `assets/admin.css`, `assets/admin.js` | The owners' editor: nights, photos, places and a how-it-works page |
+| `assets/photos/` | Sample photos: the hero (800, 1600, 2400 px), the party photo (600, 1200 px) and six 480 px gallery squares |
 | `owner/` | Redirects to `admin/` (the old drawings page) |
 
 After changing either `src/site.*.html`, the look list or the page strings in
@@ -31,6 +32,25 @@ Everything the editor saves stays in the visitor's own browser (`localStorage`),
 visitor sees their own changes and nothing is uploaded. Photos are redrawn through a canvas
 to a 900 px JPEG, which also drops any location data. **Reset the demo** on the editor's
 How it works page clears it all.
+
+## Sample photos
+
+Stock photos from Unsplash, free under the [Unsplash License](https://unsplash.com/license),
+resized and with their metadata removed. They stand in for the owners' own pictures: a real
+site would use photos of its own nights, never stock. Photos added in the editor take the
+first gallery places; the samples fill the rest. The Swiss look shows them in black and
+white.
+
+| Where | Photo |
+|---|---|
+| Hero | [William King](https://unsplash.com/photos/VqDyIbdJ9_o) |
+| Private parties | [Vitaly Gariev](https://unsplash.com/photos/JbddBtxABW0) |
+| Gallery 1 | [Cord Allman](https://unsplash.com/photos/u4bkMcjjDME) |
+| Gallery 2 | [Vitalii Khodzinskyi](https://unsplash.com/photos/7Vai5er8mxc) |
+| Gallery 3 | [Brunxs](https://unsplash.com/photos/Gi6-m_t_W-E) |
+| Gallery 4 | [Steven Aguilar](https://unsplash.com/photos/YC5R__f90SQ) |
+| Gallery 5 | [Forja2 Mx](https://unsplash.com/photos/r2kxuoOFtHY) |
+| Gallery 6 | [Brandi Alexandra](https://unsplash.com/photos/UqEJ1ojVXOY) |
 
 ## Fonts
 
