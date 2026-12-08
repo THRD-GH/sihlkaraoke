@@ -111,14 +111,14 @@
     h('span', { class: 'dow', text: SK.T.dow[d.getDay()] }), h('span', { class: 'd', text: String(d.getDate()) }), h('span', { class: 'm', text: SK.T.mon[d.getMonth()] }));
 
   document.querySelectorAll('[data-view-site]').forEach(a => { a.href = siteUrl(); if (SK.EMBED) a.target = '_top'; });
-  if (SK.EMBED) document.querySelectorAll('.ad-top .lang a').forEach(a => { a.target = '_top'; });
+  if (SK.EMBED) document.querySelectorAll('.ed-top .lang a').forEach(a => { a.target = '_top'; });
 
   /* ---------- events ---------- */
   function viewEvents() {
     const evs = SK.events(new Date());
     app.replaceChildren(
-      h('div', { class: 'ad-head' }, h('h1', { text: S.events }), h('a', { class: 'btn-add', href: '#new', text: S.newEvent })),
-      h('h2', { class: 'ad-h2', text: S.comingUp }),
+      h('div', { class: 'ed-head' }, h('h1', { text: S.events }), h('a', { class: 'btn-add', href: '#new', text: S.newEvent })),
+      h('h2', { class: 'ed-h2', text: S.comingUp }),
       evs.length ? h('div', { class: 'rows' }, evs.map(eventRow)) : h('p', { class: 'empty-note', text: S.noneComing }),
       h('p', { class: 'hint', text: S.dropsOff }));
   }
@@ -283,7 +283,7 @@
       h('h1', { text: S.photos }),
       h('div', { class: 'card' }, field(S.album, album), pick, status, thumbs, count, consent, h('div', { class: 'auto', html: S.auto }), pub,
         h('p', { class: 'hint', text: S.takeDown })),
-      h('h2', { class: 'ad-h2', text: S.onSite }), onSite,
+      h('h2', { class: 'ed-h2', text: S.onSite }), onSite,
       h('p', { class: 'hint', text: S.photosDemo }));
   }
 

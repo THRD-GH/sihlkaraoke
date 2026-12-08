@@ -211,16 +211,16 @@ function adminPage(L) {
 <body class="admin">
 ${generated}
 ${ICONS}
-<header class="ad-top">
-  <span class="ad-brand"><svg aria-hidden="true"><use href="#mic"/></svg><span>SIHL <b>KARAOKE</b></span><span class="ad-sub">${A.sub}</span></span>
+<header class="ed-top">
+  <span class="ed-brand"><svg aria-hidden="true"><use href="#mic"/></svg><span>SIHL <b>KARAOKE</b></span><span class="ed-sub">${A.sub}</span></span>
   <span class="lang">${other}</span>
-  <button type="button" class="ad-btn ad-phone" data-phone aria-pressed="false" title="${A.phoneTitle}">${A.phone}</button>
-  <a class="ad-btn ad-view" href="../neon/" data-view-site>${A.view}</a>
+  <button type="button" class="ed-btn ed-phone" data-phone aria-pressed="false" title="${A.phoneTitle}">${A.phone}</button>
+  <a class="ed-btn ed-view" href="../neon/" data-view-site>${A.view}</a>
 </header>
-<p class="ad-banner">${A.banner}</p>
-<div class="ad-wrap">
-  <nav class="ad-nav" aria-label="${A.navLabel}">${tab('events', 'events')}${tab('photos', 'photos')}${tab('places', 'places')}${tab('about', 'about')}</nav>
-  <main id="app" class="ad-main" tabindex="-1"></main>
+<p class="ed-banner">${A.banner}</p>
+<div class="ed-wrap">
+  <nav class="ed-nav" aria-label="${A.navLabel}">${tab('events', 'events')}${tab('photos', 'photos')}${tab('places', 'places')}${tab('about', 'about')}</nav>
+  <main id="app" class="ed-main" tabindex="-1"></main>
 </div>
 <script src="${L.up}assets/site.js"></script>
 <script src="${L.up}assets/admin.js"></script>
